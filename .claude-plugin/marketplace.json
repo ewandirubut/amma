@@ -1,0 +1,12 @@
+{
+  "name": "amma",
+  "description": "A caring Tamil mother for Claude Code",
+  "owner": { "name": "Ewan Dirubut" },
+  "plugins": [
+    {
+      "name": "amma",
+      "source": "./",
+      "description": "She asks if you tested, hides your .env from git, and knows what time it is."
+    }
+  ]
+}
