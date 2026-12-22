@@ -1,0 +1,9 @@
+{
+  "name": "amma",
+  "version": "1.0.0",
+  "description": "A caring Tamil mother for Claude Code. She asks if you tested, hides your .env from git, and knows what time it is.",
+  "author": { "name": "Ewan Dirubut", "url": "https://github.com/ewandirubut" },
+  "homepage": "https://github.com/ewandirubut/amma",
+  "license": "MIT",
+  "keywords": ["hooks", "git", "tests", "safety", "wellbeing"]
+}
