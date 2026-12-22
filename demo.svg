@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" role="img" aria-label="Amma stops an untested commit, asks about a late deploy, and says it is time to sleep">
+<rect width="860" height="372" rx="12" fill="#1b1320"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#e9dfe9">
+<text x="28" y="42" fill="#a795ab">$ git commit -m "fix login"</text>
+<text x="28" y="68" fill="#ffb454" font-weight="700">Amma: you changed 4 code files. No test has passed since then,</text>
+<text x="28" y="90" fill="#ffb454" font-weight="700">and now you want to commit? Run the tests first.</text>
+<text x="28" y="136" fill="#a795ab">$ git add .</text>
+<text x="28" y="162" fill="#ffb454" font-weight="700">Amma: .env has your passwords in it, and you want to give it to git.</text>
+<text x="28" y="208" fill="#a795ab">$ vercel --prod</text>
+<text x="28" y="234" fill="#ffb454" font-weight="700">Amma: it is 11:30 pm. If this breaks, you are the one who gets up.</text>
+<text x="28" y="256" fill="#ffb454" font-weight="700">Can it wait until morning?</text>
+<text x="28" y="302" fill="#a795ab">&gt; one last thing and then I'm done</text>
+<text x="28" y="328" fill="#ffb454" font-weight="700">Amma: it is 1:12 am, kanna. Commit it and sleep.</text>
+<text x="28" y="350" fill="#ffb454" font-weight="700">The bug will still be here tomorrow.</text>
+</g></svg>
